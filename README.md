@@ -42,6 +42,10 @@ judge-label-budget --help          # or: python -m judge_label_budget --help
 | `counts(judge, human)` |
 | `estimate(judge, human, min_labels=100)` |
 
+## Worked example
+
+[docs/examples/walkthrough.ipynb](docs/examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
+
 ## When to trust it
 
 Every result from this tool is scoped to the case study's simulation. The docstring below, copied verbatim from the reviewed code, says when to trust it and when not to.
