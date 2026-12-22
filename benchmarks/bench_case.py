@@ -1,7 +1,7 @@
 """Benchmark case for judge_label_budget: make(n, rng) returns a zero-argument call to time."""
 import numpy as np
 
-import judge_label_budget as tool
+import judge_correction as tool
 
 SIZES = {"small": 200, "large": 5000}
 

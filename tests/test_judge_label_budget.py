@@ -8,7 +8,7 @@ from pathlib import Path
 
 import numpy as np
 
-import judge_label_budget as jlb
+import judge_correction as jlb
 
 HERE = Path(__file__).resolve().parent
 TOOL_FUNCS = ("wilson_interval", "rogan_gladen_interval", "ppi_interval", "tuned_ppi_from_counts",

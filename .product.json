@@ -1,6 +1,8 @@
 {
- "repo": "judge-label-budget",
- "dist": "soi-judge-label-budget",
+ "repo": "judge-correction",
+ "dist": "soi-judge-correction",
+ "module": "judge_correction",
+ "old_repo": "judge-label-budget",
  "tool": "judge_label_budget",
  "version": "0.1.0",
  "domain": "evals",

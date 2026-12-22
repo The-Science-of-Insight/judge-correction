@@ -1,22 +1,24 @@
-# judge-label-budget
+# judge-correction
 
-[![CI](https://github.com/The-Science-of-Insight/judge-label-budget/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/judge-label-budget/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/soi-judge-label-budget.svg)](https://pypi.org/project/soi-judge-label-budget/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/judge-label-budget/blob/main/LICENSE)
+[![CI](https://github.com/The-Science-of-Insight/judge-correction/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/judge-correction/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/soi-judge-correction.svg)](https://pypi.org/project/soi-judge-correction/)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/The-Science-of-Insight/judge-correction/blob/main/LICENSE)
 ![Status](https://img.shields.io/badge/status-prototype%2C%20simulation--tested-orange)
 
 **In simulation, judge corrections were most reliable with the agent's own labels.**
 
 judge_label_budget is a Python tool: given a judge's verdict on every run and human labels on some, it returns a corrected pass rate with an interval, a labels-only interval and warnings, plus a check on borrowed calibration and a rough label budget. Use it to report an agent's pass rate from a judge. Tested only in simulation.
 
+In its case study, and in the docstring below, this tool is called `judge_label_budget`. Import it as `judge_correction`.
+
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
-Agentic evaluation case study (2026-12-15): [overview](https://insight.agenticstandardmodel.ai/evals/2026-12-15/case/) · [paper](https://insight.agenticstandardmodel.ai/evals/2026-12-15/paper/) ·
-[software](https://insight.agenticstandardmodel.ai/evals/2026-12-15/software/) · [research log](https://insight.agenticstandardmodel.ai/evals/2026-12-15/log/).
+Agentic evaluation case study (2026-12-15): [overview](https://insight.agenticstandardmodel.ai/evals/2026-12-15/case/) · [paper](https://insight.agenticstandardmodel.ai/evals/2026-12-15/case/paper/) ·
+[software](https://insight.agenticstandardmodel.ai/evals/2026-12-15/case/software/) · [knowledge graph](https://insight.agenticstandardmodel.ai/evals/2026-12-15/case/graph/).
 
 ## Install
 
 ```bash
-pip install soi-judge-label-budget
+pip install soi-judge-correction
 ```
 
 numpy is the only dependency (pandas optional). Python 3.10 or newer.
@@ -24,11 +26,11 @@ numpy is the only dependency (pandas optional). Python 3.10 or newer.
 ## Use
 
 ```python
-import judge_label_budget
+import judge_correction
 ```
 
 ```bash
-judge-label-budget --help          # or: python -m judge_label_budget --help
+judge-correction --help          # or: python -m judge_correction --help
 ```
 
 | Function |
@@ -41,6 +43,10 @@ judge-label-budget --help          # or: python -m judge_label_budget --help
 | `plan_labels(pilot_tab, target_width, z=Z95, cap=None)` |
 | `counts(judge, human)` |
 | `estimate(judge, human, min_labels=100)` |
+
+## Worked example
+
+[docs/examples/walkthrough.ipynb](examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
 
 ## When to trust it
 
@@ -104,7 +110,7 @@ python benchmarks/bench.py
 
 ## Documentation
 
-[https://the-science-of-insight.github.io/judge-label-budget/](https://the-science-of-insight.github.io/judge-label-budget/) (built from `docs/` with `mkdocs serve`).
+[https://the-science-of-insight.github.io/judge-correction/](https://the-science-of-insight.github.io/judge-correction/) (built from `docs/` with `mkdocs serve`).
 
 ## Releases
 

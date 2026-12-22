@@ -1,8 +1,8 @@
-site_name: judge-label-budget
+site_name: judge-correction
 site_description: "In simulation, judge corrections were most reliable with the agent's own labels"
-site_url: https://the-science-of-insight.github.io/judge-label-budget/
-repo_url: https://github.com/The-Science-of-Insight/judge-label-budget
-repo_name: The-Science-of-Insight/judge-label-budget
+site_url: https://the-science-of-insight.github.io/judge-correction/
+repo_url: https://github.com/The-Science-of-Insight/judge-correction
+repo_name: The-Science-of-Insight/judge-correction
 theme:
   name: material
   features: [content.code.copy]
